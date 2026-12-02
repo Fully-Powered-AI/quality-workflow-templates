@@ -1,0 +1,47 @@
+{
+  "id": "corrective-action-aging-review",
+  "name": "Corrective action aging review",
+  "kind": "workflow-template",
+  "version": "0.1.0",
+  "summary": "Each week the quality or safety lead gets every open corrective and preventive action from the system's export on one list: overdue, unowned, due dates moved repeatedly, containment open too long, and closed without the effectiveness check. The lead decides.",
+  "directory": "https://fullypowered.ai/workflows/corrective-action-aging-review/",
+  "primary_function": "functions/quality-management",
+  "functions": [
+    "functions/quality-management",
+    "functions/health-safety-and-environment"
+  ],
+  "industries": [
+    "industries/manufacturing",
+    "industries/life-sciences",
+    "industries/construction"
+  ],
+  "situations": [
+    "situations/established-businesses",
+    "situations/growth-and-scaling"
+  ],
+  "related": [
+    "quality-management-review-pack",
+    "audit-finding-closure-evidence",
+    "nonconformity-record-draft"
+  ],
+  "evidence": {
+    "written_by": "FullyPowered AI",
+    "source_and_rights_reviewed": true,
+    "editorially_reviewed": "2026-12-01",
+    "package_format_valid": true,
+    "tested_environments": [],
+    "tried_on_example": [
+      {
+        "product": "Claude",
+        "date": "2026-12-01",
+        "record": "public/trial.md"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "kind": "own",
+      "title": "FullyPowered AI's own account of the weekly review of open corrective and preventive actions, and its own rules for prepared work: stated column headers with a stop when one does not match, every list built only from recorded fields, every gap written as a question, and nothing changed, extended, reassigned or closed until a person decides."
+    }
+  ]
+}

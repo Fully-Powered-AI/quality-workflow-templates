@@ -1,6 +1,6 @@
 # AI workflow templates for quality management
 
-FullyPowered Workflow Templates for quality management teams turn the AI your company already pays for into a team that knows how the work is done: a quality lead with the audit evidence indexed to each request, an operations lead with the cost of poor quality worksheet prepared, a purchasing person with the supplier's reply checked against the defect. 6 workflow templates, made to be customized and deployed. All plain Markdown, all free, MIT license.
+FullyPowered Workflow Templates for quality management teams turn the AI your company already pays for into a team that knows how the work is done: a quality lead with the audit evidence indexed to each request, an operations lead with the cost of poor quality worksheet prepared, a purchasing person with the supplier's reply checked against the defect. 7 workflow templates, made to be customized and deployed. All plain Markdown, all free, MIT license.
 
 We are FullyPowered AI. We build AI workflows for companies, and these are the templates we start from. We publish them because a good starting point should be open to everyone. Copy one. Change it. Make it yours.
 
@@ -68,6 +68,7 @@ These are samples and a starting point, made to be changed to fit your procedure
 ## The quality workflow templates here today
 
 - **[Audit evidence index](audit-evidence-index/)**: The quality lead gets an index of everything an audit has asked to see: each request linked to the document that answers it, its version and owner, the records found and the gaps. The quality owner decides what is shared; nothing is certified or sent.
+- **[Corrective action aging review](corrective-action-aging-review/)**: Each week the quality or safety lead gets every open corrective and preventive action from the system's export on one list: overdue, unowned, due dates moved repeatedly, containment open too long, and closed without the effectiveness check. The lead decides.
 - **[Cost of poor quality worksheet](cost-of-poor-quality-worksheet/)**: An owner or operations lead who senses that rework, scrap and returns are costly gets one worksheet: the failure costs already on record, sorted by category, with estimates, gaps and unresolved allocations listed. The owner decides what to fix first.
 - **[Nonconformity record draft](nonconformity-record-draft/)**: A quality lead or supervisor who has spotted something wrong gets a draft record: the observation set against the stated requirement, the affected work counted from the register, and the containment options. The quality owner decides every call.
 - **[Obsolete copy check](obsolete-copy-check/)**: The quality lead gets the master document list set against the copies found at each point of use: which copies are out of date, which withdrawn documents are still held, and what proof of withdrawal exists. The document owner withdraws and replaces copies; nothing is changed.

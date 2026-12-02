@@ -12,6 +12,14 @@
       "directory": "https://fullypowered.ai/workflows/audit-evidence-index/"
     },
     {
+      "id": "corrective-action-aging-review",
+      "name": "Corrective action aging review",
+      "version": "0.1.0",
+      "summary": "Each week the quality or safety lead gets every open corrective and preventive action from the system's export on one list: overdue, unowned, due dates moved repeatedly, containment open too long, and closed without the effectiveness check. The lead decides.",
+      "path": "corrective-action-aging-review/",
+      "directory": "https://fullypowered.ai/workflows/corrective-action-aging-review/"
+    },
+    {
       "id": "cost-of-poor-quality-worksheet",
       "name": "Cost of poor quality worksheet",
       "version": "0.1.0",
