@@ -27,7 +27,7 @@ Do not use it:
 
 ## Inputs
 
-1. **Action export** from the quality or safety system, a spreadsheet or report, one row per action. Default column headers: `Action ID`, `Source type`, `Source ID`, `Title`, `Owner`, `Opened`, `Due date`, `Original due date`, `Times extended`, `Status`, `Containment status`, `Closed date`, `Effectiveness check due`, `Effectiveness check result`.
+1. **Action export** from the quality or safety system, a spreadsheet or report, one row per action. Default column headers: `Action ID, Source type, Source ID, Title, Owner, Opened, Due date, Original due date, Times extended, Status, Containment status, Closed date, Effectiveness check due, Effectiveness check result`.
    - Dates are written YYYY-MM-DD, and the review prints them the same way.
    - `Source type` is the kind of record the action came from, such as audit, inspection, incident, nonconformance or complaint. It is printed as written.
    - `Times extended` is a whole number; a blank counts as 0.
@@ -175,23 +175,10 @@ reassign, close or reopen an action or send anything; the lead approves
 and does all of that.
 
 The user will supply: an action export from the quality or safety system,
-an optional people list, and settings. Expected export headers, one per
-line:
-- Action ID
-- Source type
-- Source ID
-- Title
-- Owner
-- Opened
-- Due date
-- Original due date
-- Times extended
-- Status
-- Containment status
-- Closed date
-- Effectiveness check due
-- Effectiveness check result
-Expected people list headers:
+an optional people list, and settings. Expected export headers: Action ID,
+Source type, Source ID, Title, Owner, Opened, Due date, Original due date,
+Times extended, Status, Containment status, Closed date, Effectiveness
+check due, Effectiveness check result. Expected people list headers:
 Person or role, Active. Extra columns are ignored. If an expected header
 is missing or different, stop, show expected and found, and ask. If the
 export or the review date is missing, stop and ask. Stop on duplicate
